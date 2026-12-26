@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-26T13:41:03.912Z", "action": "Screened current contributions for open critical random walk problems."}
+{"timestamp": "2026-12-26T13:41:26.873Z", "action": "Opened PC-11505 and the avalanche paper. Located the distinction between the time variables."}
+{"timestamp": "2026-12-26T13:45:37.255Z", "action": "Compared sequential stabilization with the physical-time particle-hole result."}
+{"timestamp": "2026-12-26T13:46:08.463Z", "action": "Read the flow scaling and site-stack constructions."}
+{"timestamp": "2026-12-26T13:46:53.794Z", "action": "Located the backward threshold paths and their coalescence in the avalanche paper."}
+{"timestamp": "2026-12-26T13:51:10.193Z", "action": "Rechecked the public status and opened the original waiting-time question."}
+{"timestamp": "2026-12-26T13:51:18.707Z", "action": "Identified a new related submission, #9135."}
+{"timestamp": "2026-12-26T13:51:27.392Z", "action": "Read the pinned prior argument and isolated the remaining prescribed-index problem."}
+{"timestamp": "2026-12-26T13:52:16.924Z", "action": "Compared clock estimates and the earlier ageing bounds."}
+{"timestamp": "2026-12-26T13:54:12.549Z", "action": "Wrote the common-stack comparison, integer thresholds and one-path estimates."}
+{"timestamp": "2026-12-26T13:55:28.281Z", "action": "Wrote the stopping-time comparison, matched plateau lower bound and large-window estimates."}
+{"timestamp": "2026-12-26T13:56:09.849Z", "action": "Checked the original critical-dynamics question and the earlier contribution."}
+{"timestamp": "2026-12-26T13:57:40.602Z", "action": "Added almost-sure short and long gap arguments and rebuilt the proof."}
+{"timestamp": "2026-12-26T13:58:20.207Z", "action": "Ran finite-history, sign, covariance, and reflection checks."}
+{"timestamp": "2026-12-26T13:59:06.365Z", "action": "Replaced episode counting with a direct rate estimate valid with initial sleepers."}

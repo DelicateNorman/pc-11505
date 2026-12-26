@@ -1,0 +1,5 @@
+ranged two-site thresholds 13824
+wrong sign, wrong coin and paired killing disagreements 6912 6880 3968
+simple-walk reflection rows 160
+exact coin and covariance controls 4
+partial-history continuations 1500 incorrect all-mass exits rejected 1450
